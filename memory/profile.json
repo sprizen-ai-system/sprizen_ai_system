@@ -1,0 +1,25 @@
+{
+  "owner_name": "Zaid Khan",
+  "assistant_name": "Sprizen",
+  "education": "10th complete",
+  "religion": "Islam",
+  "goal": "AI Manager banna",
+  "family": {
+    "father": "Shaffar Khan",
+    "grandfather": "Gaffar Khan",
+    "mother": "Yasmeen Bi",
+    "maternal_grandfather": "Ameen Khan"
+  },
+  "friends": {
+    "DOST": "Farhan",
+    "Dost": "Awesh"
+  },
+  "emails": [
+    "khanzaidkhan2626@gmail.com",
+    "pathanzaidkhan2958@gmail.com"
+  ],
+  "language": "Hinglish",
+  "version": "1.0",
+  "created": "2026-04-22"
+}
+
